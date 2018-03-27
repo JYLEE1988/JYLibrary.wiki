@@ -1,4 +1,6 @@
-Welcome to the JYLibrary wiki!
+Guide to App ArchitectureCommon problems faced by app developers
+
+
 Common problems faced by app developers
 
 - desktop은 하나의 진입점인 숏컷과 싱글 monolithic process이지만 android는 이와 다르게 더 복잡한 구조이다.
